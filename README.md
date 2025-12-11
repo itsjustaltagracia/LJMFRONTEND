@@ -1,0 +1,2 @@
+# LJMFRONTEND
+frontend del crucero ✨
